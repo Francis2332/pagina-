@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Zona Byte - Hardware, Accesorios, PC Gamer y Más</title>
+    <meta
+      name="description"
+      content="Zona Byte: Tienda especializada en computadoras, hardware, periféricos y accesorios para gamers y profesionales."
+    />
+
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Contacto</h1>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+
+          <li><a href="Misionyvision.html">Mision y Vision</a></li>
+
+          <li><a href="Productos.html">Productos</a></li>
+
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contenido">
+        <section>
+          <h2>Contáctanos</h2>
+
+          <p>
+            ¿Tienes preguntas, necesitas ayuda con tu compra o quieres cotizar
+            un equipo personalizado? ¡Estamos aquí para ayudarte!
+          </p>
+
+          <h3>📨 Envíanos un mensaje</h3>
+
+          <form id="formulario">
+            <label for="nombre">Nombre completo</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Tu nombre completo"
+              required
+            />
+
+            <label for="correo">Correo electrónico</label>
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="tu@email.com"
+              required
+            />
+
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              id="mess"
+              name="mess"
+              rows="5"
+              placeholder="Escribe tu consulta aquí..."
+              required
+            ></textarea>
+
+            <button type="submit">📧 Enviar mensaje</button>
+            <div id="mensaje"></div>
+          </form>
+        </section>
+      </div>
+
+      <section style="max-width: 600px">
+        <h2>Información de Contacto</h2>
+        <div class="cards-grid" style="grid-template-columns: 1fr">
+          <div class="card">
+            <h3>📍 Ubicación</h3>
+            <p style="margin: 0">Lima, Perú<br />Av. Tecnología 123</p>
+          </div>
+
+          <div class="card">
+            <h3>📞 Teléfono</h3>
+            <p style="margin: 0">+51 987 654 321<br />Lun - Sáb: 9am - 8pm</p>
+          </div>
+
+          <div class="card">
+            <h3>📧 Email</h3>
+            <p style="margin: 0">info@zonabyte.com<br />ventas@zonabyte.com</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const form = document.getElementById("formulario");
+
+      const mensaje = document.getElementById("mensaje");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const nombre = document.getElementById("nombre").value;
+        const email = document.getElementById("correo").value;
+
+        mensaje.textContent = `¡Bienvenido, ${nombre}! Nos pondremos en contacto contigo a través de ${email}.`;
+        mensaje.style.color = "green";
+        mensaje.style.display = "block";
+      });
+    </script>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Zona Byte</h3>
+          <p>
+            Tu tienda especializada en hardware, componentes y accesorios para
+            PC Gamer. Equipamos tu setup con lo mejor del mercado.
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Enlaces Rápidos</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Misionyvision.html">Misión y Visión</a></li>
+            <li><a href="Productos.html">Productos</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <ul>
+            <li>📧 info@zonabyte.com</li>
+            <li>📱 +51 987 654 321</li>
+            <li>📍 Lima, Perú</li>
+            <li>🕒 Lun - Sáb: 9am - 8pm</li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Síguenos</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 Zona Byte. Todos los derechos reservados | Curso de Taller
+          de Programación - UTP
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

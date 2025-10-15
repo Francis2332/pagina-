@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Zona Byte - Computadoras y Laptops</title>
+  <meta name="description" content="Productos de Computadoras y Laptops en Zona Byte." />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+    <h1>Periféricos Gaming</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Misionyvision.html">Misión y Visión</a></li>
+        <li><a href="Productos.html">Productos</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="filter-panel">
+      <h3>Filtros</h3>
+      <select id="filtro-precio" onchange="filtrarProductos()">
+        <option value="all">Todos los precios</option>
+        <option value="bajo">Menos de S/ 250</option>
+        <option value="medio">S/ 250 - S/ 500</option>
+        <option value="alto">Más de S/ 500</option>
+      </select>
+      <select id="filtro-marca" onchange="filtrarProductos()">
+        <option value="all">Todas las marcas</option>
+        <option value="Asus">Razer</option>
+        <option value="Acer">Logitech</option>
+        <option value="HP">Corsair</option>
+        <option value="Lenovo">HyperX</option>
+        <option value="Apple">Samsung</option>
+      </select>
+
+    </aside>
+
+    <main>
+      <section>
+        <h2>Productos de Periféricos </h2>
+        <p>Explora nuestra selección de periféricos para gmers o uso común del día a día.</p>
+        <div class="inventario-grid">
+          <!-- Productos específicos de esta categoría con imágenes -->
+          <div class="producto-item" data-precio="medio" data-marca="Razer" > <!--Referencia a la clase producto-item-->
+            <img src="img/periferico-audifono-razer.png" alt="Razer BlackShark" class="product-img">
+            <h4>Razer BlackShark V3 Pro for Xbox - 2XKO Edition</h4>
+            <p class="precio">S/ 290</p>
+            <span class="stock disponible">✅ Disponible</span>
+            </div>
+            <div class="producto-item" data-precio="alto" data-marca="Razer" >
+            <img src="img/periferico-microfono-razer.png" alt="Razer Micrófono" class="product-img">
+            <h4>Micrófono Razer Seiren V3 Blanco Chroma RGB USB Supercardioide</h4>
+            <p class="precio">S/ 590</p>
+            <span class="stock disponible">✅ Disponible</span>
+            </div>
+            <div class="producto-item" data-precio="alto" data-marca="Logitech" >
+            <img src="img/periferico-teclado-logitech.png" alt="Logitech Teclado" class="product-img">
+            <h4>Teclado Gamer Logitech G915 X Lightspeed Bt Lightsync Mechanical Black</h4>
+            <p class="precio">S/ 790</p>
+            <span class="stock disponible">✅ Disponible</span>
+            </div>
+            <div class="producto-item" data-precio="medio" data-marca="Logitech" >
+            <img src="img/logitech-g502-hero.jpg" alt="Logitech mouse" class="product-img">
+            <h4>Logitech G502 Hero</h4>
+            <p class="precio">S/ 280</p>
+            <span class="stock disponible">✅ Disponible</span>
+            </div>
+            <div class="producto-item" data-precio="bajo" data-marca="Corsair" >
+            <img src="img/corsair-mousepad.png" alt="Corsair mousepad" class="product-img">
+            <h4>Mouse Pad Corsair Mm350 Champion Xl</h4>
+            <p class="precio">S/ 80</p>
+            <span class="stock disponible">✅ Disponible</span>
+            </div>
+            <div class="producto-item" data-precio="medio" data-marca="Corsair" >
+            <img src="img/corsair-teclado-mecánico.png" alt="Corsair teclado" class="product-img">
+            <h4>Teclado mecánico para juegos Corsair K70 RGB MK2 SE </h4>
+            <p class="precio">S/ 180</p>
+            <span class="stock disponible">⚠️ Bajo stock</span>
+            </div>
+            <div class="producto-item" data-precio="alto" data-marca="Samsung" >
+            <img src="img/samsung-odyssey-g7.jpg" alt="Corsair mousepad" class="product-img">
+            <h4>Monitor Samsung Odyssey g7</h4>
+            <p class="precio">S/ 1000</p>
+            <span class="stock disponible">✅ Disponible</span>
+            </div>
+            <div class="producto-item" data-precio="medio" data-marca="HyperX" >
+            <img src="img/hyperx-alloy-origins.jpg" alt="HyperX teclado" class="product-img">
+            <h4>Teclado HyperX Alloy Origins</h4>
+            <p class="precio">S/ 350</p>
+            <span class="stock disponible">⚠️ Bajo stock</span>
+            </div>
+            <div class="producto-item" data-precio="medio" data-marca="HyperX" >
+            <img src="img/hyperx-cloud-ii.jpg" alt="HyperX teclado" class="product-img">
+            <h4>Audifono HyperX Cloud II</h4>
+            <p class="precio">S/ 290</p>
+            <span class="stock disponible">❌ Agotado</span>
+            </div>
+            <!--Añadir mas ideas-->
+            <div class="producto-item" data-precio="bajo" data-marca="Corsair" >
+            <img src="img/" alt="More ideas :v" class="product-img">
+            <h4>xxx</h4>
+            <p class="precio">S/ 80</p>
+            <span class="stock disponible">❌ Agotado</span>
+            </div>
+            
+
+      </section>
+    </main>
+  </div>
+
+  <footer>
+   <div class="footer-content">
+      <div class="footer-section">
+        <h3>Zona Byte</h3>
+        <p>Tu tienda especializada en hardware, componentes y accesorios para PC Gamer. Equipamos tu setup con lo mejor del mercado.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Enlaces Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Misionyvision.html">Misión y Visión</a></li>
+          <li><a href="Productos.html">Productos</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <ul>
+          <li>📧 info@zonabyte.com</li>
+          <li>📱 +51 987 654 321</li>
+          <li>📍 Lima, Perú</li>
+          <li>🕒 Lun - Sáb: 9am - 8pm</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Zona Byte. Todos los derechos reservados | Curso de Taller de Programación - UTP</p>
+    </div>
+  </footer>
+
+  <script>
+    function filtrarProductos() {
+      const precio = document.getElementById('filtro-precio').value;
+      const marca = document.getElementById('filtro-marca').value;
+      const procesador = document.getElementById('filtro-procesador').value;
+      document.querySelectorAll('.producto-item').forEach(item => {
+        const itemPrecio = item.dataset.precio;
+        const itemMarca = item.dataset.marca;
+        const itemProcesador = item.dataset.procesador;
+        item.style.display = (
+          (precio === 'all' || itemPrecio === precio) &&
+          (marca === 'all' || itemMarca === marca) &&
+          (procesador === 'all' || itemProcesador === procesador)
+        ) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

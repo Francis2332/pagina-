@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Zona Byte - Computadoras y Laptops</title>
+  <meta name="description" content="Productos de Computadoras y Laptops en Zona Byte." />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+    <h1>Computadoras y Laptops</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Misionyvision.html">Misión y Visión</a></li>
+        <li><a href="Productos.html">Productos</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="filter-panel">
+      <h3>Filtros</h3>
+      <select id="filtro-precio" onchange="filtrarProductos()">
+        <option value="all">Todos los precios</option>
+        <option value="bajo">Menos de S/ 1,500</option>
+        <option value="medio">S/ 1,500 - S/ 4,000</option>
+        <option value="alto">Más de S/ 4,000</option>
+      </select>
+      <select id="filtro-marca" onchange="filtrarProductos()">
+        <option value="all">Todas las marcas</option>
+        <option value="Asus">Asus</option>
+        <option value="Acer">Acer</option>
+        <option value="HP">HP</option>
+        <option value="Lenovo">Lenovo</option>
+        <option value="Apple">Apple</option>
+      </select>
+      <select id="filtro-procesador" onchange="filtrarProductos()">
+        <option value="all">Todas los procesadores</option>
+        <option value="Intel">Intel</option>
+        <option value="AMD">AMD</option>
+        <option value="AMD">Chip Apple Mx</option>
+      </select>
+    </aside>
+
+    <main>
+      <section>
+        <h2>Productos de Computadoras y Laptops</h2>
+        <p>Explora nuestra selección de computadoras y laptops de alto rendimiento.</p>
+        <div class="inventario-grid"><!---->
+          <!-- Productos específicos de esta categoría con imágenes -->
+          <div class="producto-item" data-precio="alto" data-marca="Asus" data-procesador="Intel">
+            <img src="img/intel-i9-laptop.jpg" alt="Laptop con Intel Core i9" class="product-img">
+            <h4>Laptop Gamer Asus Rox Strix Intel Core i9 13900K 16GB Ram 1Tb</h4>
+            <p class="precio">S/ 6,500</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item" data-precio="alto" data-marca="all" data-procesador="AMD">
+            <img src="img/amd-workstation.jpg" alt="Workstation AMD" class="product-img">
+            <h4>Workstation AMD Ryzen 9-7950X3D, RTX 4080 Super, 64GB RAM 2Tb </h4>
+            <p class="precio">S/ 12,200</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div> 
+          <div class="producto-item" data-precio="bajo" data-marca="Lenovo" data-procesador="Intel">
+            <img src="img/lenovo-slim.jpg" alt="Lenovo slim" class="product-img">
+            <h4>Lenovo Ideapad Slim 3 Intel Core i5-12450H 8 núcleos, 8GB RAM, disco sólido de 512GB</h4>
+            <p class="precio">S/ 1,500</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item" data-precio="medio" data-marca="Asus" data-procesador="AMD">
+            <img src="img/asus-zeenbook14.jpg" alt="" class="product-img">
+            <h4>Asus Zenbook 14 OLED AMD Ryzen AI 7 350, 16GB RAM, 1TB </h4>
+            <p class="precio">S/ 4,200</p>
+            <span class="stock disponible">⚠️ Bajo stock</span>
+          </div>
+          
+          <div class="producto-item" data-precio="medio" data-marca="Acer" data-procesador="Intel">
+            <img src="img/acer-aspire.jpg" alt="Acer Aspire" class="product-img">
+            <h4>Acer Aspire Intel i7-1255U, 16GB RAM, 512GB </h4>
+            <p class="precio">S/ 2,200</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+  
+          <div class="producto-item" data-precio="alto" data-marca="Apple" data-procesador="Chip Apple Mx">
+            <img src="img/macbook-air.jpg" alt="MacBook Air" class="product-img">
+            <h4>Macbook Air, Chip M4, 16GB RAM, disco sólido de 256GB, Azul cielo </h4>
+            <p class="precio">S/ 5,200</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+                
+          <div class="producto-item" data-precio="medio" data-procesador="Intel">
+            <img src="img/computadora-samsung.png" alt="Computadora" class="product-img">
+            <h4>COMPUTADORA SAMSUNG INTEL CORE I7 RAM 16GB PC 3.4 GHZ VIDEO DISCO +SSD 240GB MONITOR 24 1TB GT 750 4GB </h4>
+            <p class="precio">S/ 2,500</p>
+            <span class="stock disponible">⚠️ Bajo stock </span>
+          </div>
+          <div class="producto-item" data-precio="medio" data-procesador="Intel">
+            <img src="img/computadora-intel.png" alt="Computadora intel" class="product-img">
+            <h4>COMPUTADORA PC GAMER INTEL CORE I7-10TH RAM 16GB DISCO 1TB+SSD 480GB VIDEO RX 550 4GB CASE GAMER RGB</h4>
+            <p class="precio">S/ 3,200</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item" data-precio="alto" data-marca="Apple" data-procesador="Chip Apple Mx">
+            <img src="img/computadora-apple.png" alt="Workstation AMD" class="product-img">
+            <h4>RAM MAC STUDIO CHIP M2 ULTRA 64GB 1TB SSD </h4>
+            <p class="precio">S/ 5,200</p>
+            <span class="stock disponible">❌ Agotado</span>
+          </div>
+          <div class="producto-item" data-precio="bajo" data-procesador="Intel">
+            <img src="img/computadora-intel-2.png" alt="Workstation AMD" class="product-img">
+            <h4>COMPUTADORA SIGMA PC INTEL CORE I7 3.2 GHZ RAM DISCO DURO 1TB CASE 350W 16GB </h4>
+            <p class="precio">S/ 1,499</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item" data-precio="medio" data-procesador="AMD">
+            <img src="img/computadora-amd.png" alt="Workstation AMD" class="product-img">
+            <h4>COMPUTADORA SIGMA AMD RYZEN 5 RAM 16GB PC 5600GT DISCO DURO +DISCO SSD 480GB CASE GAMER 1TB</h4>
+            <p class="precio">S/ 1,900</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+            <!--FAlta-->
+          <div class="producto-item" data-precio="bajo" data-marca="HP" data-procesador ="Intel">
+            <img src="img/hp-i5.jpg" alt="Laptop Hp" class="product-img">
+            <h4>HP Intel Core i5-1334U, 8GB RAM, disco sólido de 512GB</h4>
+            <p class="precio">S/ 1.500</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item" data-precio="alto" data-marca="AMD">
+            <img src="img/amd-workstation.jpg" alt="Workstation AMD" class="product-img">
+            <h4>Workstation AMD Ryzen 9 7950X3D, RTX 4080 Super, 64GB RAM 2Tb </h4>
+            <p class="precio">S/ 12,200</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item" data-precio="alto" data-marca="AMD">
+            <img src="img/amd-workstation.jpg" alt="Workstation AMD" class="product-img">
+            <h4>Workstation AMD Ryzen 9 7950X3D, RTX 4080 Super, 64GB RAM 2Tb </h4>
+            <p class="precio">S/ 12,200</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+   <div class="footer-content">
+      <div class="footer-section">
+        <h3>Zona Byte</h3>
+        <p>Tu tienda especializada en hardware, componentes y accesorios para PC Gamer. Equipamos tu setup con lo mejor del mercado.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Enlaces Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Misionyvision.html">Misión y Visión</a></li>
+          <li><a href="Productos.html">Productos</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <ul>
+          <li>📧 info@zonabyte.com</li>
+          <li>📱 +51 987 654 321</li>
+          <li>📍 Lima, Perú</li>
+          <li>🕒 Lun - Sáb: 9am - 8pm</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Zona Byte. Todos los derechos reservados | Curso de Taller de Programación - UTP</p>
+    </div>
+  </footer>
+
+  <script>
+    function filtrarProductos() {
+      const precio = document.getElementById('filtro-precio').value;
+      const marca = document.getElementById('filtro-marca').value;
+      const procesador = document.getElementById('filtro-procesador').value;
+      document.querySelectorAll('.producto-item').forEach(item => {
+        const itemPrecio = item.dataset.precio;
+        const itemMarca = item.dataset.marca;
+        const itemProcesador = item.dataset.procesador;
+        item.style.display = (
+          (precio === 'all' || itemPrecio === precio) &&
+          (marca === 'all' || itemMarca === marca) &&
+          (procesador === 'all' || itemProcesador === procesador)
+        ) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

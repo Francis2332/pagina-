@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Zona Byte - Hardware, Accesorios, PC Gamer y Más</title>
+    <meta
+      name="description"
+      content="Zona Byte: Tienda especializada en computadoras, hardware, periféricos y accesorios para gamers y profesionales."
+    />
+
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body>
+  <header>
+    <h1>Productos</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Misionyvision.html">Mision y Vision</a></li>
+        <li><a href="Productos.html">Productos</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="filter-panel">
+      <h3>Filtros</h3>
+      <select id="filtro-categoria" onchange="filtrarProductos()">
+        <option value="all">Todas las categorías</option>
+        <option value="Componente">Componentes</option>
+        <option value="Periférico">Periféricos</option>
+        <option value="Accesorio">Accesorios</option>
+      </select>
+    </aside>
+
+    <main>
+      <section>
+        <h2>Nuestros Productos</h2>
+        <p>En <strong>Zona Byte</strong> encontrarás todo lo que necesitas para llevar tu experiencia gamer y tecnológica al siguiente nivel.</p>
+
+        <div class="cards-grid">
+  <a href="Producto_Computo.html" class="category-card">
+    <img src="img/computadoras.jpg" alt="Computadoras y Laptops" class="category-img">
+    <h3>🖥️ Computadoras y Laptops</h3>
+  </a>
+  <a href="Producto_Perifericos.html" class="category-card">
+    <img src="img/perifericos.jpg" alt="Periféricos Gaming" class="category-img">
+    <h3>⌨️ Periféricos Gaming</h3>
+  </a>
+  <a href="Producto_Componentes.html" class="category-card">
+    <img src="img/componentes.jpg" alt="Componentes" class="category-img">
+    <h3>🧩 Componentes</h3>
+  </a>
+  <a href="Producto_Accesorios.html" class="category-card">
+    <img src="img/accesorios.jpg" alt="Accesorios" class="category-img">
+    <h3>🎮 Accesorios</h3>
+  </a>
+</div>
+
+        <h2 class="inventario-title">Inventario Destacado</h2>
+        <div class="inventario-grid">
+          <div class="producto-item">
+            <img src="img/intel-i9-13900k.jpg" alt="Intel Core i9-13900K" class="product-img">
+            <h4>Intel Core i9-13900K</h4>
+            <p class="categoria">Componente</p>
+            <p class="precio">S/ 2,500</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item">
+            <img src="img/nvidia-rtx-4080.jpg" alt="NVIDIA RTX 4080" class="product-img">
+            <h4>NVIDIA RTX 4080</h4>
+            <p class="categoria">Componente</p>
+            <p class="precio">S/ 5,800</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item">
+            <img src="img/samsung-odyssey-g7.jpg" alt="Monitor Samsung Odyssey G7" class="product-img">
+            <h4>Monitor Samsung Odyssey G7</h4>
+            <p class="categoria">Periférico</p>
+            <p class="precio">S/ 1,800</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item">
+            <img src="img/hyperx-alloy-origins.jpg" alt="HyperX Alloy Origins" class="product-img">
+            <h4>HyperX Alloy Origins</h4>
+            <p class="categoria">Accesorio</p>
+            <p class="precio">S/ 350</p>
+            <span class="stock bajo">⚠️ Bajo stock</span>
+          </div>
+          <div class="producto-item">
+            <img src="img/logitech-g502-hero.jpg" alt="Logitech G502 HERO" class="product-img">
+            <h4>Logitech G502 HERO</h4>
+            <p class="categoria">Accesorio</p>
+            <p class="precio">S/ 280</p>
+            <span class="stock disponible">✅ Disponible</span>
+          </div>
+          <div class="producto-item">
+            <img src="img/hyperx-cloud-ii.jpg" alt="HyperX Cloud II" class="product-img">
+            <h4>HyperX Cloud II</h4>
+            <p class="categoria">Accesorio</p>
+            <p class="precio">S/ 290</p>
+            <span class="stock agotado">❌ Agotado</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Zona Byte</h3>
+        <p>Tu tienda especializada en hardware, componentes y accesorios para PC Gamer. Equipamos tu setup con lo mejor del mercado.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Enlaces Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Misionyvision.html">Misión y Visión</a></li>
+          <li><a href="Productos.html">Productos</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <ul>
+          <li>📧 info@zonabyte.com</li>
+          <li>📱 +51 987 654 321</li>
+          <li>📍 Lima, Perú</li>
+          <li>🕒 Lun - Sáb: 9am - 8pm</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Zona Byte. Todos los derechos reservados | Curso de Taller de Programación - UTP</p>
+    </div>
+  </footer>
+
+  <script>
+    function filtrarProductos() {
+      const filtro = document.getElementById('filtro-categoria').value;
+      document.querySelectorAll('.producto-item').forEach(item => {
+        item.style.display = (filtro === 'all' || item.querySelector('.categoria').textContent === filtro) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
